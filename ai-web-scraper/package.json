@@ -24,7 +24,7 @@
   "author": "JigsawStack",
   "license": "ISC",
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.6.0",
+    "@modelcontextprotocol/sdk": "^1.24.0",
     "dotenv": "^16.4.7",
     "jigsawstack": "^0.0.26",
     "zod": "3.24.2"
