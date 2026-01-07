@@ -38,7 +38,7 @@
   "author": "JigsawStack",
   "license": "ISC",
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.6.0",
+    "@modelcontextprotocol/sdk": "^1.25.2",
     "dotenv": "^16.4.7",
     "jigsawstack": "^0.0.26",
     "ts-node": "^10.9.2",
